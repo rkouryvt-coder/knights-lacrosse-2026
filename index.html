@@ -39,7 +39,7 @@
   --wall:#15100F; --wall-2:#1D1715; --paper:#251D1A; --card:#211A17;
   --ink:#F3E8DA; --ink-2:#C9B8A6; --line:rgba(243,232,218,.13);
   --stone:#B3A597; --stone-2:#7F7368;
-  --wine:#9A2E3E; --wine-ink:#F0C98E; --wine-soft:#3A2420; --wine-hi:#C24A60;
+  --wine:#9A2E3E; --wine-ink:#E9B3AE; --wine-soft:#3A2420; --wine-hi:#B03E55;
   --open:#86D29F; --open-soft:#1C3426; --soon:#EDB86A; --soon-soft:#3A2B16; --shut:#A39B93; --shut-soft:#2A2523;
   --shadow:rgba(0,0,0,.55); color-scheme:dark;
 }
@@ -47,14 +47,14 @@
   --wall:#15100F; --wall-2:#1D1715; --paper:#251D1A; --card:#211A17;
   --ink:#F3E8DA; --ink-2:#C9B8A6; --line:rgba(243,232,218,.13);
   --stone:#B3A597; --stone-2:#7F7368;
-  --wine:#9A2E3E; --wine-ink:#F0C98E; --wine-soft:#3A2420; --wine-hi:#C24A60;
+  --wine:#9A2E3E; --wine-ink:#E9B3AE; --wine-soft:#3A2420; --wine-hi:#B03E55;
   --open:#86D29F; --open-soft:#1C3426; --soon:#EDB86A; --soon-soft:#3A2B16; --shut:#A39B93; --shut-soft:#2A2523;
   --shadow:rgba(0,0,0,.55); color-scheme:dark}}
 :root[data-theme="dark"]{
   --wall:#15100F; --wall-2:#1D1715; --paper:#251D1A; --card:#211A17;
   --ink:#F3E8DA; --ink-2:#C9B8A6; --line:rgba(243,232,218,.13);
   --stone:#B3A597; --stone-2:#7F7368;
-  --wine:#9A2E3E; --wine-ink:#F0C98E; --wine-soft:#3A2420; --wine-hi:#C24A60;
+  --wine:#9A2E3E; --wine-ink:#E9B3AE; --wine-soft:#3A2420; --wine-hi:#B03E55;
   --open:#86D29F; --open-soft:#1C3426; --soon:#EDB86A; --soon-soft:#3A2B16; --shut:#A39B93; --shut-soft:#2A2523;
   --shadow:rgba(0,0,0,.55); color-scheme:dark}
 
@@ -274,8 +274,8 @@ body.locked{overflow:hidden}
 
 .pass{position:relative;margin-top:18px;border-radius:24px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;color:#F6E7D8;
   background:radial-gradient(120% 120% at 80% 0%,#9A2B3F,#4E111C 72%);
-  box-shadow:inset 0 0 0 7px transparent,inset 0 0 0 8px rgba(243,213,138,.7),0 18px 34px -14px rgba(80,20,30,.6)}
-.pass h2{font-size:clamp(26px,7.6vw,34px);color:var(--gold-hi)}
+  box-shadow:inset 0 0 0 7px transparent,inset 0 0 0 8px rgba(246,231,216,.45),0 18px 34px -14px rgba(80,20,30,.6)}
+.pass h2{font-size:clamp(26px,7.6vw,34px);color:#F6E7D8}
 .pass .eyebrow{color:#E9C2B4}
 .pass .patti{width:84px;height:84px;grid-row:1/4;grid-column:2}
 .rank{font:italic 500 1.1rem/1.3 var(--display)}
@@ -324,7 +324,7 @@ nav.tabs{position:fixed;z-index:6;left:50%;bottom:calc(12px + env(safe-area-inse
   background:rgba(32,14,16,.82);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);
   border:1px solid rgba(243,213,138,.22);box-shadow:0 18px 40px rgba(20,6,8,.4),inset 0 1px 0 rgba(255,255,255,.08)}
 nav.tabs button{border:0;background:none;display:grid;justify-items:center;gap:2px;font-size:.7rem;font-weight:600;letter-spacing:.02em;color:#F3E6D6;opacity:.66;padding:8px 0 7px;border-radius:20px;min-height:52px;transition:background .25s,color .25s,opacity .25s;min-width:0}
-nav.tabs button[aria-selected="true"]{opacity:1;color:#2A1306;background:linear-gradient(180deg,#F8E2A4,#E2B65C);box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+nav.tabs button[aria-selected="true"]{opacity:1;color:#2A1306;background:#F3E8DA;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
 nav.tabs svg{width:24px;height:24px}
 .toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--wall);padding:12px 18px;border-radius:999px;font-size:.94rem;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;z-index:10;max-width:calc(100% - 32px);text-align:center}
 .toast.show{opacity:1}
@@ -373,10 +373,10 @@ input,textarea{caret-color:var(--wine-ink)}
 /* =========================== LA BOTTEGA =========================== */
 .perk{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin:0 0 18px;padding:14px 16px;border-radius:20px;text-decoration:none;color:#F6E7D8;
   background:radial-gradient(120% 140% at 90% 0%,#9A2B3F,#4E111C 75%);box-shadow:inset 0 0 0 1px rgba(243,213,138,.45),0 14px 26px -14px rgba(80,20,30,.6);border:0;width:100%;text-align:left;font:inherit;cursor:pointer}
-.perk b{display:block;font:600 1.12rem/1.15 var(--display);color:var(--gold-hi)}
+.perk b{display:block;font:600 1.12rem/1.15 var(--display);color:#F6E7D8}
 .perk span{font-size:.9rem;color:#EBCFC4}
 .perk .ico{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(243,213,138,.16);font-size:1.3rem}
-.perk .go{font-size:1.2rem;color:var(--gold-hi)}
+.perk .go{font-size:1.2rem;color:#F6E7D8}
 .shop{display:grid;gap:16px}
 .prod{display:grid;border-radius:26px;overflow:hidden;background:linear-gradient(170deg,var(--paper),var(--card));border:1px solid var(--line);box-shadow:0 16px 32px -16px var(--shadow)}
 .stage{all:unset;box-sizing:border-box;position:relative;display:grid;place-items:center;aspect-ratio:16/11;cursor:pointer;
@@ -406,7 +406,7 @@ input,textarea{caret-color:var(--wine-ink)}
 .add.ok::after{content:"✓"}
 .bgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .bundle{position:relative;display:grid;gap:10px;padding:16px;border-radius:24px;background:linear-gradient(170deg,var(--paper),var(--card));border:1px solid var(--line);box-shadow:0 14px 28px -16px var(--shadow)}
-.bundle.star{box-shadow:inset 0 0 0 2px var(--gold),0 14px 28px -16px var(--shadow)}
+.bundle.star{box-shadow:inset 0 0 0 2px var(--wine-hi),0 14px 28px -16px var(--shadow)}
 .ribbon{position:absolute;top:-11px;right:16px;background:var(--wine);color:#FFF3E4;font:500 .68rem/1 var(--mono);letter-spacing:.14em;padding:7px 10px;border-radius:999px}
 .thumbs{display:flex;gap:6px;align-items:center;justify-content:center;min-height:96px;padding:10px;border-radius:16px;background:radial-gradient(90% 90% at 80% 0,rgba(255,214,140,.6),transparent 60%),#E3C994}
 :root[data-sky="night"] .thumbs{background:radial-gradient(90% 90% at 80% 0,rgba(255,170,80,.3),transparent 60%),#2E221B}
@@ -432,7 +432,7 @@ input,textarea{caret-color:var(--wine-ink)}
 .bagbtn{position:fixed;z-index:6;right:16px;bottom:calc(88px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:999px;border:0;
   background:var(--ink);color:var(--wall);font:600 .95rem var(--body);box-shadow:0 12px 26px rgba(20,6,8,.35)}
 .bagbtn[hidden],:root:not([data-view="shop"]) .bagbtn{display:none}
-.bagbtn i{font-style:normal;min-width:24px;height:24px;border-radius:12px;display:grid;place-items:center;background:var(--gold-hi);color:#2A1306;font-size:.8rem;padding:0 6px}
+.bagbtn i{font-style:normal;min-width:24px;height:24px;border-radius:12px;display:grid;place-items:center;background:var(--wine-hi);color:#FFF4E6;font-size:.8rem;padding:0 6px}
 .bag h2{font-size:clamp(26px,7vw,32px);padding-right:50px}
 .line{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .line svg{width:56px;height:auto}
@@ -456,8 +456,8 @@ input,textarea{caret-color:var(--wine-ink)}
 .reward h3{font-size:1.35rem;line-height:1.1}
 .reward p{margin:0;color:var(--ink-2);font-size:.95rem}
 .bar{height:12px;border-radius:999px;background:var(--wall-2);border:1px solid var(--line);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#E2B65C,var(--wine-hi))}
-.reward.won{box-shadow:inset 0 0 0 2px var(--gold),0 18px 34px -16px var(--shadow)}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--wine-hi)}
+.reward.won{box-shadow:inset 0 0 0 2px var(--wine-hi),0 18px 34px -16px var(--shadow)}
 .terms{font-size:.8rem;color:var(--stone)}
 
 /* =========================== HERO LANTERN GLOW + ENTRANCE =========================== */
@@ -566,7 +566,8 @@ input,textarea{caret-color:var(--wine-ink)}
 
 .newbie .ill-fallback,.banner .ill-fallback{position:absolute;inset:0;padding:8% 6% 4%;background:linear-gradient(180deg,var(--pick-1),var(--pick-2))}
 .newbie .ill-fallback .la,.banner .ill-fallback .la{height:100%;width:100%}
-.newbie .acts .btn{white-space:nowrap;padding-inline:12px}.banner .ill-fallback .la{opacity:.45}
+.newbie .acts .btn{white-space:nowrap;padding-inline:12px}.banner .ill-fallback .la{opacity:.22}
+.plan-link{display:block;margin:14px auto 0;min-height:44px;font:500 .95rem var(--body);color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
 .ill-fallback .la g>*{stroke-dashoffset:0}.ill-fallback .la .acc{opacity:1}
 .banner.noimg::after{background:linear-gradient(180deg,rgba(20,10,6,0) 55%,rgba(20,10,6,.6))}
 /* =========================== THE PLANNER STORY (front door for visitors not in Florence) =========================== */
@@ -583,13 +584,14 @@ input,textarea{caret-color:var(--wine-ink)}
 .st-top .brand{color:#FFF6EA;min-width:0}
 .st-live{font:500 .7rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;border-radius:999px;color:#FFF6EA;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);text-decoration:none;white-space:nowrap}
 .st-copy{max-width:600px;margin:0 auto;width:100%;padding:0 18px calc(116px + env(safe-area-inset-bottom,0px));display:grid;gap:16px}
-.st-copy .kick{justify-self:start;font:500 .68rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:#F3D58A;background:rgba(36,14,8,.62);padding:8px 11px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.st-copy .kick{justify-self:start;font:500 .68rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:#F6E7D8;background:rgba(36,14,8,.62);padding:8px 11px;border-radius:999px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .st-copy h1{font-size:clamp(40px,12.4vw,66px);line-height:.94;letter-spacing:-.035em;font-variation-settings:"SOFT" 90,"WONK" 1,"opsz" 144;text-shadow:0 4px 30px rgba(0,0,0,.35)}
 .st-copy h1 em{font-style:italic;color:#F3D58A}
 .st-proof{display:flex;align-items:center;gap:12px;font:500 1rem/1.35 var(--body);color:rgba(255,246,234,.9)}
 .st-proof b{font:italic 600 2.6rem/1 var(--display);color:#F3D58A;font-variant-numeric:tabular-nums}
 .st-proof i{width:9px;height:9px;border-radius:50%;background:#86D29F;flex:none;box-shadow:0 0 0 0 rgba(134,210,159,.6);animation:ping 1.8s infinite}
-.st-proof.rest i{background:#F3D58A;animation:none}
+.st-proof.rest i{background:#B3A597;animation:none}
+.st-proof.rest b{color:#F6E7D8}
 .st-ctas{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 .st-ctas .btn{min-height:56px;font-size:1.04rem}
 .st-ctas .btn.ghost{background:rgba(255,250,240,.14);border-color:rgba(255,250,240,.4);color:#FFF6EA;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -609,13 +611,13 @@ input,textarea{caret-color:var(--wine-ink)}
 #stPicks .pick{opacity:1;transform:none}
 #stChapters .chapter{opacity:1;transform:none}
 .st-pass{position:relative;overflow:hidden;border-radius:28px;padding:24px 22px;color:#F6E7D8;background:radial-gradient(120% 120% at 85% 0%,#9A2B3F,#4E111C 72%);box-shadow:inset 0 0 0 8px transparent,inset 0 0 0 9px rgba(243,213,138,.6),0 22px 40px -18px rgba(80,20,30,.6);display:grid;gap:14px}
-.st-pass h2{font-size:clamp(30px,8.6vw,40px);line-height:1;color:#F3D58A;letter-spacing:-.02em}
+.st-pass h2{font-size:clamp(30px,8.6vw,40px);line-height:1;color:#F6E7D8;letter-spacing:-.02em}
 .st-pass p{margin:0;color:#EBCFC4;font-size:1rem;max-width:34ch}
 .st-pass .stamps-mini{display:flex;gap:10px;flex-wrap:wrap}
-.st-pass .stamps-mini span{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;text-align:center;font:600 .56rem/1.1 var(--body);letter-spacing:.04em;text-transform:uppercase;padding:6px;border:2px solid rgba(243,213,138,.75);color:#F3D58A;transform:rotate(var(--r))}
-.st-pass .stamps-mini span.empty{border-style:dashed;border-color:rgba(243,213,138,.35);color:rgba(243,213,138,.5)}
+.st-pass .stamps-mini span{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;text-align:center;font:600 .56rem/1.1 var(--body);letter-spacing:.04em;text-transform:uppercase;padding:6px;border:2px solid rgba(246,231,216,.7);color:#F6E7D8;transform:rotate(var(--r))}
+.st-pass .stamps-mini span.empty{border-style:dashed;border-color:rgba(246,231,216,.3);color:rgba(246,231,216,.45)}
 .st-pass .tee{position:absolute;right:-18px;bottom:-14px;width:130px;opacity:.95;transform:rotate(-8deg);filter:drop-shadow(-8px 12px 14px rgba(0,0,0,.35))}
-.st-pass .btn{justify-self:start;background:linear-gradient(180deg,#F8E2A4,#E2B65C);color:#2A1306;border:0;box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.st-pass .btn{justify-self:start;background:#F6E7D8;color:#2A1306;border:0;box-shadow:0 10px 22px rgba(0,0,0,.25)}
 .st-shop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .st-prod{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:6px;justify-items:center;text-align:center;padding:14px 8px;border-radius:20px;background:linear-gradient(170deg,var(--paper),var(--card));border:1px solid var(--line);box-shadow:0 12px 24px -18px var(--shadow);min-width:0}
 .st-prod svg{width:100%;max-width:92px;height:auto;filter:drop-shadow(-4px 8px 8px rgba(60,30,10,.25))}
@@ -658,6 +660,14 @@ input,textarea{caret-color:var(--wine-ink)}
 .detail .card h3{padding-right:46px}
 
 .skyline .lit *{fill:var(--lit)}
+
+/* One color headings: no accent phrase in a second color */
+h1 em,h2 em,h3 em,h1 i,h2 i,h3 i{color:inherit!important;font-style:inherit!important;-webkit-text-fill-color:currentColor;background:none}
+
+/* critique fixes */
+.st-live,button.clock[data-mode]{min-height:44px;display:inline-flex;align-items:center}
+.piazza-in{margin-top:34px}
+@media (max-width:360px){.orb{width:32px;height:32px;margin:-16px 0 0 -16px}}
 </style>
 
 </head><body>
@@ -677,7 +687,7 @@ input,textarea{caret-color:var(--wine-ink)}
 <header class="sky" id="sky">
   <div class="stars" id="stars" aria-hidden="true"></div>
   <div class="orb" id="orb" aria-hidden="true"></div>
-  <div class="sky-bar"><span class="brand"><svg viewBox="0 0 22 26" aria-hidden="true"><path d="M2 25V11a9 9 0 0 1 18 0v14Z" fill="currentColor" opacity=".25"/><path d="M2 25V11a9 9 0 0 1 18 0v14" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 25V12a5 5 0 0 1 10 0v13" fill="#FFB45A"/></svg><span>Wine Goggles</span></span><span style="display:flex;gap:8px;align-items:center"><button class="clock" data-mode="story" style="cursor:pointer">Plan a trip</button><span class="clock" id="clock">Firenze</span></span></div>
+  <div class="sky-bar"><span class="brand"><svg viewBox="0 0 22 26" aria-hidden="true"><path d="M2 25V11a9 9 0 0 1 18 0v14Z" fill="currentColor" opacity=".25"/><path d="M2 25V11a9 9 0 0 1 18 0v14" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 25V12a5 5 0 0 1 10 0v13" fill="#FFB45A"/></svg><span>Wine Goggles</span></span><span style="display:flex;gap:8px;align-items:center"><span class="clock" id="clock">Firenze</span></span></div>
   <div class="sky-head">
     <h1 class="sr-only">Wine Goggles, the wine windows of Florence pouring right now</h1>
     <div class="count" id="heroCount"></div>
@@ -790,7 +800,7 @@ input,textarea{caret-color:var(--wine-ink)}
       <section class="st-sec" aria-labelledby="stFaq">
         <span class="eyebrow">Good to know</span>
         <h2 id="stFaq">Questions travellers ask</h2>
-        <div class="faq"><details><summary>Are wine windows real?</summary><p>Yes. Florentine families began cutting these little arched doors into their palazzi in the 1500s to sell wine from their estates straight to the street. About 180 survive inside the city, and around a dozen still pour.</p></details><details><summary>How much is a glass?</summary><p>Usually about €5 to €10 for a glass of red. Each window's card here shows its pour and price when we know it.</p></details><details><summary>When are they open?</summary><p>Most pour from late morning or late afternoon into the evening, and many close by 23:00. Some close on Sundays or in August. The doors in Wine Goggles show live hours in Florence time.</p></details><details><summary>Do I need to book?</summary><p>No. Walk up, knock or ring the little bell, order through the window, and pay right there.</p></details><details><summary>Where do I find them?</summary><p>They cluster in the Oltrarno around Santo Spirito, near Santa Croce, and in the streets around the Duomo and Palazzo Vecchio. The map shows every one, with the open ones glowing.</p></details></div>
+        <div class="faq"><details><summary>Are wine windows real?</summary><p>Yes. Florentine families began cutting these little arched doors into their palazzi in the 1500s to sell wine from their estates straight to the street. About 180 survive inside the city, and <span data-n="conf">11</span> are confirmed pouring today, with <span data-n="unv">6</span> more unverified.</p></details><details><summary>How much is a glass?</summary><p>Usually about €5 to €10 for a glass of red. Each window's card here shows its pour and price when we know it.</p></details><details><summary>When are they open?</summary><p>Most pour from late morning or late afternoon into the evening, and many close by 23:00. Some close on Sundays or in August. The doors in Wine Goggles show live hours in Florence time.</p></details><details><summary>Do I need to book?</summary><p>No. Walk up, knock or ring the little bell, order through the window, and pay right there.</p></details><details><summary>Where do I find them?</summary><p>They cluster in the Oltrarno around Santo Spirito, near Santa Croce, and in the streets around the Duomo and Palazzo Vecchio. The map shows every one, with the open ones glowing.</p></details></div>
       </section>
 
       <div class="st-foot"><button class="btn primary" data-mode="live">I'm in Florence. Show me what's pouring</button></div>
@@ -861,19 +871,25 @@ input,textarea{caret-color:var(--wine-ink)}
         <span class="from"><label for="near">From</label><select class="chip" id="near"></select></span>
       </div>
       <div class="list" id="list"></div>
-      <p class="foot">Hours come from venue listings and recent visits, cross checked on 7 October 2026 by three independent AI reviewers (Claude, ChatGPT and Kimi). Windows are run by small businesses and may close early on a quiet night, so treat the light as a strong hint. Knock, smile, say <i>buonasera</i>.</p>
+      <p class="foot">Hours come from venue listings and recent visits, last checked on 7 October 2026. Windows are run by small businesses and may close early on a quiet night, so treat the light as a strong hint. Knock, smile, say <i>buonasera</i>.</p>
     
+<section id="piazza" class="piazza-in" hidden>
+      <div class="section-h"><h2>La Piazza</h2><span class="eyebrow" id="pzCount">Tonight</span></div>
+      <p class="foot" style="margin-top:0">Who is sipping where, how long the line is, and what is worth the walk. Check in from any window card.</p>
+      <div class="feed" id="feed"><div class="lesson"><h3>Quiet piazza</h3><p>No check ins yet tonight. Tap "I drank here" on a window and be the first.</p></div></div>
+    </section>
+
       <section class="newbie" id="newbie" aria-labelledby="nbH">
         <div class="pic"><video class="ill" src="https://d8j0ntlcm91z4.cloudfront.net/user_3IExjvXffg8w0KfG1pbbd1L5wNe/hf_20261212_225039_6b239031-781f-4982-b119-d111ace8d440.mp4" poster="https://d8j0ntlcm91z4.cloudfront.net/user_3IExjvXffg8w0KfG1pbbd1L5wNe/hf_20261212_224930_92367518-ab4d-4db1-abf8-172b86b095c0.png" autoplay muted loop playsinline preload="metadata" aria-label="Short film: looking through the goggles as a wine window door opens and a glass of red is passed out" onerror="this.closest('.pic').classList.add('noimg')"></video><span class="ill-fallback" data-art="Oltrarno"></span></div>
         <div class="body">
           <h2 id="nbH">New to Florence? <em>Knock.</em></h2>
-          <p class="lede">For almost 500 years Florentines have sold wine through tiny arched doors in palace walls. About a dozen still pour. Here is how it works.</p>
+          <p class="lede">For almost 500 years Florentines have sold wine through tiny arched doors in palace walls. <span data-n="conf">11</span> are confirmed pouring and <span data-n="unv">6</span> more are unverified. Here is how it works.</p>
           <ol class="steps">
             <li><span class="n" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 29s-9-9.2-9-16a9 9 0 0 1 18 0c0 6.8-9 16-9 16Z"/><path d="M12.5 17V12a3.5 3.5 0 0 1 7 0v5Z"/></svg></span><span><b>Find one that is open</b><span>The light on each door here is live, in Florence time.</span></span></li>
             <li><span class="n" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 28V12a7 7 0 0 1 14 0v16"/><path d="M5 28h22"/><path d="M26 6v3M28.5 10.5l-2 .5M24 4.5l.5 2"/><circle cx="20" cy="19" r="1"/></svg></span><span><b>Knock or ring the bell</b><span>The little door swings open. Say "un rosso, per favore."</span></span></li>
             <li><span class="n" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4h12c0 9-2.5 13-6 13S10 13 10 4Z"/><path d="M10.6 9h10.8"/><path d="M16 17v9M11 28h10"/></svg></span><span><b>Sip in the street</b><span>A glass is usually €5 to €10. Stamp your passport, then find the next.</span></span></li>
           </ol>
-          <div class="acts"><button class="btn primary" data-go="map">Open the map</button><button class="btn" id="shareBtn">Share it</button></div>
+          <div class="acts"><button class="btn primary" data-go="map">Open the map</button><button class="btn" id="shareBtn">Share it</button></div><button class="linkish plan-link" data-mode="story">Planning a trip? See the whole story →</button>
         </div>
       </section>
     </section>
@@ -884,19 +900,24 @@ input,textarea{caret-color:var(--wine-ink)}
         <div class="legend"><span><svg viewBox="-8 -10 16 20"><path d="M-6 7V-2A6 6 0 0 1 6 -2V7Z" fill="#F0A24A" stroke="#6A1726" stroke-width="1.7"/></svg>Pouring</span><span><svg viewBox="-8 -10 16 20"><path d="M-6 7V-2A6 6 0 0 1 6 -2V7Z" fill="var(--paper)" stroke="var(--soon)" stroke-width="2.4"/></svg>Last call or opening soon</span><span><svg viewBox="-8 -10 16 20"><path d="M-6 7V-2A6 6 0 0 1 6 -2V7Z" fill="#7D7873"/></svg>Closed</span><span><svg viewBox="-8 -8 16 16"><circle r="5" fill="#2F6FB0" stroke="#fff" stroke-width="2"/></svg>You</span></div>
       </div>
       <div id="mapDetail"></div>
+      <div class="section-h"><h2>How sure we are</h2></div>
+      <div class="lesson">
+        <p>Every window was checked against its own website, recent visits and the Associazione Buchette del Vino register. Each card carries one of three marks.</p>
+        <div class="board">
+          <div><span class="badge b-c">Confirmed</span><span>Recent dated reports of drinks served through the window.</span></div>
+          <div><span class="badge b-l">Likely</span><span>Listed as active, but sources disagree on hours or are older.</span></div>
+          <div><span class="badge b-u">Uncertain</span><span>Window may not be in use. Go in and ask.</span></div>
+        </div>
+      </div>
     </section>
 
-    <section id="tab-piazza" data-tab hidden role="tabpanel">
-      <div class="section-h"><h2>La Piazza</h2><span class="eyebrow" id="pzCount">Tonight</span></div>
-      <p class="foot" style="margin-top:0">Who is sipping where, how long the line is, and what is worth the walk. Check in from any window card.</p>
-      <div class="feed" id="feed"><div class="lesson"><h3>Quiet piazza</h3><p>No check ins yet tonight. Tap "I drank here" on a window and be the first.</p></div></div>
-    </section>
 
     <section id="tab-pass" data-tab hidden role="tabpanel">
-      <div class="pass"><div class="patti" aria-hidden="true"></div><span class="eyebrow">Passaporto delle buchette</span><h2 id="passTitle">0 of 14 windows</h2><div class="rank" id="passRank"></div></div>
+      <div class="pass"><div class="patti" aria-hidden="true"></div><span class="eyebrow">Passaporto delle buchette</span><h2 id="passTitle">0 of 11 windows</h2><div class="rank" id="passRank"></div></div>
       <div class="reward" id="reward"></div>
       <div class="stamps" id="stamps"></div>
       <p class="foot">Tap "I drank here" on any window to earn its stamp. Stamps stay on this phone.</p>
+      <button class="perk" data-go="shop"><span class="ico" aria-hidden="true">🛍</span><span><b>La Bottega</b><span>The Toc Toc Tee, the passport journal and the brass bell keychain.</span></span><span class="go" aria-hidden="true">→</span></button>
     </section>
 
     <section id="tab-shop" data-tab hidden role="tabpanel">
@@ -916,7 +937,7 @@ input,textarea{caret-color:var(--wine-ink)}
       <div class="section-h"><h2>Quick quiz</h2><span class="eyebrow num" id="qScore"></span></div>
       <div class="lesson quiz" id="quiz"></div>
 
-      <div class="section-h"><h2>Ask a Florentine</h2><span class="eyebrow">Powered by Claude</span></div>
+      <div class="section-h" id="askH"><h2>Ask a Florentine</h2></div>
       <div class="lesson ask" id="askBox">
         <label for="askIn" class="eyebrow">Anything about Florence, food or wine</label>
         <textarea id="askIn" placeholder="Where do locals get lampredotto near Santo Spirito?"></textarea>
@@ -924,15 +945,6 @@ input,textarea{caret-color:var(--wine-ink)}
         <div class="answer" id="askOut"></div>
       </div>
 
-      <div class="section-h"><h2>The review board</h2></div>
-      <div class="lesson">
-        <p>Every window was cross checked by Claude, ChatGPT and Kimi against operator websites, Michelin, recent reviews and the Associazione Buchette del Vino register. Where they disagreed, the window is marked Likely or Uncertain. A green tick from a visitor in La Piazza beats them all.</p>
-        <div class="board">
-          <div><span class="badge b-c">Confirmed</span><span>Recent dated reports of drinks served through the window.</span></div>
-          <div><span class="badge b-l">Likely</span><span>Listed as active, but sources disagree on hours or are older.</span></div>
-          <div><span class="badge b-u">Uncertain</span><span>Window may not be in use. Go in and ask.</span></div>
-        </div>
-      </div>
     </section>
   </main>
 </div>
@@ -940,9 +952,7 @@ input,textarea{caret-color:var(--wine-ink)}
 <nav class="tabs" role="tablist" aria-label="Sections">
   <button role="tab" aria-selected="true" data-go="now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h10c0 6-2 9-5 9s-5-3-5-9zM12 12v8M8 21h8"/></svg>Pour now</button>
   <button role="tab" aria-selected="false" data-go="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg>Map</button>
-  <button role="tab" aria-selected="false" data-go="piazza" id="piazzaTab" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2-5 5-5s5 2 5 5M11 20c0-3 2-5 5-5s5 2 5 5"/></svg>Piazza</button>
   <button role="tab" aria-selected="false" data-go="pass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="11" r="3"/></svg>Passport</button>
-  <button role="tab" aria-selected="false" data-go="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Shop</button>
   <button role="tab" aria-selected="false" data-go="flo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V11a8 8 0 0 1 16 0v10M4 21h16M12 3v3"/></svg>Florence</button>
 </nav>
 <button class="bagbtn" id="bagBtn" hidden aria-label="Open your bag"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="bagSum">Bag</span><i id="bagN">0</i></button>
@@ -1213,6 +1223,7 @@ function renderPicks(t){
   let later=rows.filter(r=>r.st.s==="later").sort((a,b)=>a.st.inm-b.st.inm);
   let list=open.slice(0,8);if(list.length<4)list=list.concat(later.slice(0,4-list.length));
   if(!list.length)list=rows.filter(r=>r.w.v==="c").slice(0,6);
+  $("#picks").hidden=!open.length;
   $("#picksSub").textContent=open.length?"Swipe the street. Every window pouring now, closest first.":"The doors are shut for now. These open next.";
   const key=list.map(r=>r.w.id+r.st.s+(stamps[r.w.id]?1:0)).join();
   if(key===picksKey){list.forEach(r=>{const e=document.querySelector(`.pick[data-detail="${r.w.id}"] .foot2 span`);if(e)e.textContent=r.d+" min walk"});return}
@@ -1272,12 +1283,14 @@ function renderNearest(t){
     $("#spotTip").innerHTML=`<b>Patti's tip:</b> ${c.w.tip}`;
     $("#spotGo").href=walkUrl(c.w);$("#spotGo").hidden=false;$("#spotStamp").hidden=false;$("#spotStamp").dataset.stamp=c.w.id;$("#spotStamp").textContent=stamps[c.w.id]?"Stamped":"I drank here";$("#spotStamp").classList.toggle("stamped",!!stamps[c.w.id]);
   }else{
-    $("#spotInfo").innerHTML=`<h2>The windows are resting</h2><div class="near-meta">Next pour: ${nextOpen(t)}</div>`;
+    const nx=nextInfo(t);$("#spotKick").textContent=nx?"Next to open":"Nothing pouring";$("#spotInfo").innerHTML=nx?`<h2>${nx.w.name}</h2><div class="near-meta"><span class="num">Opens ${nx.at}</span> · in ${inWords(nx.inm)}</div>`:`<h2>Back tomorrow</h2><div class="near-meta">First pour from 09:30</div>`;$("#spotStamp").hidden=true;if(nx){$("#spotGo").href=walkUrl(nx.w);$("#spotGo").hidden=false;$("#spotTip").innerHTML=`<b>Patti's tip:</b> ${nx.w.tip}`}
     $("#spotTip").innerHTML=`<b>Patti's tip:</b> Even Florence naps. Grab a gelato at Vivoli and come back when the doors open.`;
     $("#spotGo").hidden=true;$("#spotStamp").hidden=true;
   }
 }
-function nextOpen(t){let best=null;for(const w of W){if(w.kind!=="wine")continue;const s=status(w,t);if(s.s==="later"&&(!best||s.inm<best.inm))best={...s,n:w.name}}return best?`${best.n} at ${best.at}`:"tomorrow from 09:30"}
+function nextInfo(t){let best=null;for(const w of W){if(w.kind!=="wine"||w.v==="u")continue;const s=status(w,t);if(s.s==="later"&&(!best||s.inm<best.inm))best={...s,w}}return best}
+function inWords(m){m=Math.max(0,Math.round(m));const h=Math.floor(m/60),r=m%60;return h?`${h} h ${String(r).padStart(2,"0")} min`:`${r} min`}
+function nextOpen(t){const b=nextInfo(t);return b?`${b.w.name} at ${b.at}`:"tomorrow from 09:30"}
 
 /* Map: project lat/lng to the viewBox */
 const B={lat0:43.7782,lat1:43.7638,lng0:11.2432,lng1:11.2672};
@@ -1358,7 +1371,7 @@ function renderMap(t){
 }
 function renderPass(){if(typeof renderReward==="function")renderReward();
   const n=W.filter(w=>stamps[w.id]).length;
-  const nw=W.filter(w=>w.kind==="wine"&&stamps[w.id]).length,tot=W.filter(w=>w.kind==="wine").length;$("#passTitle").textContent=`${nw} of ${tot} windows`+(stamps.vivoli?" + gelato bonus":"");
+  const nw=W.filter(w=>w.kind==="wine"&&w.v!=="u"&&stamps[w.id]).length,nu=W.filter(w=>w.kind==="wine"&&w.v==="u"&&stamps[w.id]).length;$("#passTitle").textContent=`${nw} of ${NCONF} windows`+(nu?` + ${nu} unverified`:"")+(stamps.vivoli?" + gelato bonus":"");
   $("#passRank").textContent=nw>=10?"Rank: Granduca. You know Florence like Cosimo did.":nw>=6?"Rank: Mercante di vino":nw>=3?"Rank: Fiorentino d'adozione":nw>=1?"Rank: Pellegrino, first window found":"Rank: Turista. Go knock on a window.";
   $("#stamps").innerHTML=W.map(w=>{const s=stamps[w.id];return`<div class="stamp ${s?"got":""}">${w.name}${s?`<small>${s}</small>`:""}</div>`}).join("");
 }
@@ -1372,9 +1385,10 @@ function cheers(){
 }
 function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),1800)}
 
+let stampArm=null;
 document.addEventListener("click",e=>{
   const s=e.target.closest("[data-stamp]");
-  if(s){const id=s.dataset.stamp;if(stamps[id]){delete stamps[id];store.set("bv_stamps",stamps);render()}else openSheet(id);return}
+  if(s){const id=s.dataset.stamp;if(stamps[id]){delete stamps[id];store.set("bv_stamps",stamps);render()}else{const w=W.find(x=>x.id===id),st=w&&status(w,romeNow());if(st&&st.s!=="open"&&stampArm!==id){stampArm=id;toast("This window isn't pouring right now. Tap again if you drank here earlier.");setTimeout(()=>{if(stampArm===id)stampArm=null},6000)}else{stampArm=null;openSheet(id)}}return}
   const p=e.target.closest("[data-pin]");if(p){selected=p.dataset.pin;renderMap(romeNow());return}
   const tb=e.target.closest("[data-go]");if(tb){goView(tb.dataset.go)}
 });
@@ -1402,7 +1416,7 @@ $("#near").onchange=e=>{
 const LS=[
  ["1559","Cosimo's tax break","Grand Duke Cosimo I let noble families sell wine from their own estates straight to the street without paying the innkeepers' cut. Antinori, Frescobaldi and Ricasoli carved little arched windows into their palazzi, and the wine came down from the cellar by the flask. Some of those families still make wine today."],
  ["1634","The first contactless service","During the plague of the 1630s, Florentine scholar Francesco Rondinelli wrote that sellers passed wine through the windows and took coins on a metal paddle, sometimes rinsed in vinegar. Nearly 400 years later, in 2020, the city reopened the windows for exactly the same reason."],
- ["181","Count the arches","The Associazione Buchette del Vino has mapped about 180 windows inside the city and about 300 across Tuscany. Look for the brass plaques they install. The best preserved originals are on Via del Giglio and Via del Sole. Only about a dozen pour today."],
+ ["181","Count the arches","The Associazione Buchette del Vino has mapped about 180 windows inside the city and about 300 across Tuscany. Look for the brass plaques they install. The best preserved originals are on Via del Giglio and Via del Sole. Today <span data-n=\"conf\">11</span> are confirmed pouring."],
  ["Gallo Nero","Read the rooster","The black rooster on a bottle neck means Chianti Classico, from the hills between Florence and Siena. Plain Chianti can come from a much larger area. The house red at most windows is a young Sangiovese, which pairs perfectly with salty finocchiona or a crostino."],
  ["Aperitivo","Drink like a Florentine","Locals have a glass between 18:30 and 20:30 with a bite to eat, and nobody drinks to get drunk. Order coffee standing at the bar, never a cappuccino after lunch, and a bistecca alla fiorentina is ordered by weight and served rare. Keep the glass near the window so you are not blocking a neighbour's door."]
 ];
@@ -1447,7 +1461,7 @@ quiz();
 /* Ask a Florentine (Claude) */
 (async()=>{
   const sample=window.claude?await window.claude.use("sample").catch(()=>null):null;
-  if(!sample){$("#askBox").innerHTML=`<p>Open this page in the Claude app to chat with a local guide about Florence, food and wine.</p>`;return}
+  if(!sample){$("#askBox").hidden=true;$("#askH").hidden=true;return}
   let ctl=null;
   $("#askGo").onclick=async()=>{
     const q=$("#askIn").value.trim();if(!q)return;
@@ -1526,7 +1540,7 @@ async function drawFeed(){
   if(!window.claude)return;
   const[db,user]=await Promise.all([window.claude.use("db").catch(()=>null),window.claude.use("user").catch(()=>null)]);
   if(!db||!user)return;
-  social.db=db;social.user=user;$("#piazzaTab").hidden=false;
+  social.db=db;social.user=user;$("#piazza").hidden=false;
   try{social.me=await user.id()}catch(e){}
   db.collection("checkins").onSnapshot(snap=>{
     social.docs={};snap.docs.forEach(d=>{const v=d.data();if(v)social.docs[d.id]=v});
@@ -1640,7 +1654,7 @@ function renderReward(){
 drawShop();saveBag();
 
 /* ===== Two front doors: the planner story and the live finder ===== */
-function goView(v){document.querySelectorAll("nav.tabs [data-go]").forEach(b=>b.setAttribute("aria-selected",b.dataset.go===v||(v==="story"&&b.dataset.go==="now")));
+function goView(v){const nv={story:"now",shop:"pass"}[v]||v;document.querySelectorAll("nav.tabs [data-go]").forEach(b=>b.setAttribute("aria-selected",b.dataset.go===nv));
   document.querySelectorAll("[data-tab]").forEach(sec=>sec.hidden=sec.id!=="tab-"+v);document.documentElement.dataset.view=v;window.scrollTo(0,0)}
 function setMode(m){try{localStorage.setItem("wg_mode",m)}catch(e){}goView(m==="live"?"now":"story")}
 const SHARE_URL="https://wine-goggles.com/";
@@ -1656,7 +1670,7 @@ function renderStory(t){
   const wines=W.filter(w=>w.kind==="wine"&&w.v!=="u"),openN=wines.filter(w=>status(w,t).s==="open").length;
   $("#stProof").classList.toggle("rest",!openN);
   $("#stCount").textContent=openN||wines.length;
-  $("#stCountTxt").textContent=openN?(openN===1?"wine window pouring right now in Florence":"wine windows pouring right now in Florence"):`wine windows, next pour ${nextOpen(t)} Florence time`;
+  $("#stCountTxt").textContent=openN?(openN===1?"wine window pouring right now in Florence":"wine windows pouring right now in Florence"):`confirmed windows · ${NUNV} unverified. Next pour ${nextOpen(t)} Florence time`;
   const pk=$("#pkTrack");if(pk&&$("#stPicks").dataset.k!==pk.innerHTML.length+""){$("#stPicks").innerHTML=pk.innerHTML;$("#stPicks").dataset.k=pk.innerHTML.length;$("#stPicks").querySelectorAll(".pick").forEach(p=>p.classList.add("drawn"))}
 }
 (function(){
@@ -1670,10 +1684,11 @@ function renderStory(t){
   goView((mode||(inFlorence?"live":"story"))==="live"?"now":"story");
 })();
 
+var NCONF=W.filter(w=>w.kind==="wine"&&w.v!=="u").length,NUNV=W.filter(w=>w.kind==="wine"&&w.v==="u").length;
+const fillN=()=>document.querySelectorAll("[data-n]").forEach(e=>e.textContent=e.dataset.n==="conf"?NCONF:NUNV);fillN();new MutationObserver(fillN).observe(document.getElementById("lessons")||document.body,{childList:true,subtree:true});
 render();
 setInterval(()=>{render();if(social.db)drawFeed()},60000);
 </script>
-
 
 
 <script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));</script></body></html>
